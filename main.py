@@ -19,246 +19,229 @@ HTML = """
 
 body {
     font-family: Arial, sans-serif;
-    background:
-        radial-gradient(ellipse at top, #49330d 0%, #171006 35%, #050505 75%);
+    background: #071b25;
     color: white;
+}
+
+.hero {
     min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 35px 20px;
+    background:
+        linear-gradient(90deg, rgba(3,18,27,.88), rgba(3,18,27,.35)),
+        url("https://images.unsplash.com/photo-1572331165267-854da2b10ccc")
+        center/cover no-repeat;
 }
 
 .container {
     width: 100%;
-    max-width: 760px;
+    max-width: 1100px;
     margin: auto;
-    padding: 35px 20px;
 }
 
-.hero {
-    text-align: center;
-    padding: 45px 25px;
-    border: 1px solid rgba(238, 190, 75, 0.55);
-    border-radius: 24px;
-    background: linear-gradient(145deg, #211a0d, #090909 65%);
-    box-shadow: 0 0 45px rgba(218, 164, 48, 0.12);
-}
-
-.symbol {
-    color: #f3c65e;
-    font-size: 38px;
-    margin-bottom: 12px;
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
 }
 
 .logo {
-    font-size: clamp(35px, 8vw, 58px);
+    font-size: 25px;
     font-weight: 900;
     letter-spacing: 2px;
-    color: #f5d477;
-    text-shadow: 0 3px 20px rgba(240, 183, 53, 0.3);
 }
 
-.year {
-    font-size: clamp(48px, 10vw, 75px);
-    font-weight: 900;
-    color: #d99d25;
-    line-height: 1;
+.logo span {
+    color: #e9c477;
+}
+
+.tag {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #f0d99e;
+}
+
+.content {
+    max-width: 590px;
+}
+
+.eyebrow {
+    color: #e9c477;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
     margin-bottom: 20px;
 }
 
-.line {
-    width: 90px;
-    height: 3px;
-    background: #e8b94f;
-    margin: 20px auto;
-    border-radius: 5px;
+h1 {
+    font-size: clamp(40px, 7vw, 70px);
+    line-height: 1.05;
+    margin-bottom: 22px;
 }
 
-.subtitle {
-    color: #f0d38b;
-    font-size: 15px;
-    letter-spacing: 2px;
-    line-height: 1.7;
+h1 span {
+    color: #e9c477;
 }
 
 .description {
-    color: #c9c4b8;
-    font-size: 16px;
+    color: #e4e9ec;
+    font-size: 17px;
     line-height: 1.7;
-    margin: 22px auto;
-    max-width: 500px;
+    max-width: 490px;
+    margin-bottom: 30px;
 }
 
-.features {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-    margin: 32px 0;
+.panel {
+    background: rgba(5, 23, 31, .88);
+    border: 1px solid rgba(233,196,119,.55);
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 450px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 60px rgba(0,0,0,.35);
 }
 
-.feature {
-    width: 125px;
-    color: #e8c66f;
-    font-size: 14px;
+.panel h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.panel p {
+    color: #c5d0d5;
+    font-size: 13px;
     line-height: 1.5;
+    margin-bottom: 16px;
 }
 
-.feature-icon {
-    font-size: 30px;
-    margin-bottom: 9px;
-}
-
-.form-box {
-    max-width: 440px;
-    margin: 25px auto 0;
-}
-
-input[type="text"],
-input[type="tel"] {
+input:not([type="checkbox"]) {
     width: 100%;
-    padding: 17px;
-    margin: 8px 0;
-    background: #171717;
-    border: 1px solid #80652e;
-    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: 9px;
+    border: 1px solid #53656c;
+    background: #102b36;
     color: white;
-    font-size: 16px;
-    outline: none;
+    font-size: 15px;
 }
 
-input:focus {
-    border-color: #f4ca64;
-    box-shadow: 0 0 12px rgba(244, 202, 100, 0.15);
+input::placeholder {
+    color: #b6c1c5;
 }
 
 label {
-    display: block;
-    text-align: left;
-    color: #aaa;
     font-size: 12px;
-    margin: 12px 0;
+    color: #d7dfe2;
+    line-height: 1.5;
 }
 
 button {
     width: 100%;
-    padding: 18px;
-    margin-top: 12px;
+    padding: 17px;
+    margin-top: 17px;
     border: none;
-    border-radius: 13px;
-    background: linear-gradient(90deg, #bd8420, #ffe18a, #dba52e);
-    color: #171006;
-    font-size: 17px;
+    border-radius: 9px;
+    background: linear-gradient(100deg, #c69b50, #f3dfa9);
+    color: #14232a;
     font-weight: 900;
+    font-size: 14px;
     letter-spacing: 1px;
     cursor: pointer;
-    box-shadow: 0 5px 25px rgba(226, 173, 55, 0.2);
-    transition: 0.2s;
 }
 
 button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 30px rgba(226, 173, 55, 0.35);
+    filter: brightness(1.1);
 }
 
 .footer {
-    text-align: center;
-    color: #777;
+    color: #c1cdd1;
     font-size: 11px;
-    line-height: 1.7;
-    margin-top: 28px;
+    text-align: center;
+    margin-top: 30px;
 }
 
-@media (max-width: 480px) {
-    .container {
-        padding: 18px 12px;
+@media (max-width: 600px) {
+    nav {
+        margin-bottom: 45px;
+    }
+
+    .tag {
+        display: none;
     }
 
     .hero {
-        padding: 35px 17px;
+        padding: 25px 18px;
+        background-position: center;
     }
 
-    .features {
-        gap: 12px;
+    .panel {
+        padding: 21px;
     }
 
-    .feature {
-        width: 95px;
-        font-size: 12px;
+    .description {
+        font-size: 15px;
     }
 }
 </style>
 </head>
 
 <body>
+<section class="hero">
 <div class="container">
-    <main class="hero">
 
-        <div class="symbol">✦</div>
+<nav>
+    <div class="logo">EASY MONEY <span>2027</span></div>
+    <div class="tag">NUEVAS OPORTUNIDADES</div>
+</nav>
 
-        <div class="logo">EASY MONEY</div>
-        <div class="year">2027</div>
+<div class="content">
+    <div class="eyebrow">UNA NUEVA FORMA DE DESCUBRIR OPORTUNIDADES</div>
 
-        <div class="line"></div>
+    <h1>
+        TU PRÓXIMO<br>
+        <span>COMIENZO</span><br>
+        EMPIEZA AQUÍ
+    </h1>
 
-        <div class="subtitle">
-            DESCUBRE NUEVAS OPORTUNIDADES
-        </div>
+    <p class="description">
+        Descubre propuestas, tareas y oportunidades
+        que puedes conocer desde cualquier lugar.
+        Infórmate y descubre qué opciones existen para ti.
+    </p>
 
-        <p class="description">
-            Conoce diferentes propuestas y oportunidades.
-            Infórmate de cómo funciona cada una y descubre
-            si alguna encaja contigo.
-        </p>
+    <div class="panel">
+        <h2>Descubre las oportunidades</h2>
+        <p>Déjanos tus datos para continuar y conocer más información.</p>
 
-        <div class="features">
-            <div class="feature">
-                <div class="feature-icon">✧</div>
-                Información clara
-            </div>
+        <form action="/contacto" method="POST">
+            <input name="nombre" placeholder="Tu nombre"
+                   required maxlength="80">
 
-            <div class="feature">
-                <div class="feature-icon">◈</div>
-                Nuevas propuestas
-            </div>
-
-            <div class="feature">
-                <div class="feature-icon">➤</div>
-                Acceso a Telegram
-            </div>
-        </div>
-
-        <div class="line"></div>
-
-        <form class="form-box" action="/contacto" method="POST">
-
-            <input type="text"
-                   name="nombre"
-                   placeholder="Tu nombre"
-                   required
-                   maxlength="80">
-
-            <input type="tel"
-                   name="telefono"
+            <input name="telefono" type="tel"
                    placeholder="Tu teléfono"
-                   required
-                   maxlength="20">
+                   required maxlength="20">
 
             <label>
                 <input type="checkbox" required>
-                Acepto continuar para conocer las oportunidades.
+                Acepto continuar y ser dirigido al canal de Telegram.
             </label>
 
             <button type="submit">
-                DESCUBRIR OPORTUNIDADES&nbsp; →
+                DESCUBRIR OPORTUNIDADES →
             </button>
         </form>
-
-    </main>
-
-    <footer class="footer">
-        EASY MONEY 2027<br>
-        Las oportunidades y sus condiciones pueden variar.
-        No se garantizan ingresos.
-    </footer>
+    </div>
 </div>
+
+<div class="footer">
+    EASY MONEY 2027 · Las oportunidades pueden variar.
+    No se garantizan ingresos.
+</div>
+
+</div>
+</section>
 </body>
 </html>
 """
